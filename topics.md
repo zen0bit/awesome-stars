@@ -1935,6 +1935,7 @@
 
 ## others 
 
+- [cliamp/kleeamp](https://github.com/cliamp/kleeamp) - Cliamp, just for the mobile phone
 - [sinelaw/fresh](https://github.com/sinelaw/fresh) - Terminal based IDE & text editor: easy, powerful and fast
 - [MordechaiShebuel/scripts](https://github.com/MordechaiShebuel/scripts) - the Anti-Distro - Distro Files, your system should be sovereign not subject to a distro
 - [mendescotta/gnome51-void-linux](https://github.com/mendescotta/gnome51-void-linux) - GNOME 51 package templates for Void Linux (runit/elogind)
@@ -2476,7 +2477,7 @@
 
 - [Khame/kxbps](https://github.com/Khame/kxbps) - Native KDE Plasma front end for the xbps package manager
 - [VUP-Linux/vup](https://github.com/VUP-Linux/vup) - VUP + Vuru: A Package manager & User Repo for Void Linux
-- [mendescotta/Caerus](https://github.com/mendescotta/Caerus) - A modern GTK4 package manager for Void, Alpine and Chimera Linux
+- [mendescotta/Caerus](https://github.com/mendescotta/Caerus) - A modern GTK4 package manager for Void xbps, Alpine and Chimera APK
 - [pkgforge/soar](https://github.com/pkgforge/soar) - A fast, modern, distro-independent package manager that just works [maintainer=@QaidVoid]
 - [MuntashirAkon/AppManager](https://github.com/MuntashirAkon/AppManager) - A full-featured package manager and viewer for Android
 - [kdeldycke/meta-package-manager](https://github.com/kdeldycke/meta-package-manager) - 🎁 snapshot every package on your machine to one file, restore it on a new one
