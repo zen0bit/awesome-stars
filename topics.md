@@ -1938,6 +1938,8 @@
 
 ## others 
 
+- [status4O4/xbps-tree](https://github.com/status4O4/xbps-tree) - A fast CLI utility for visualizing dependency trees of xbps packages, written in Rust.
+- [wearmed/vpa](https://github.com/wearmed/vpa) - The endgame Void Linux package manager — xbps, the AUR, Flathub and .deb/.rpm/.xbps files in one tool
 - [sofijacom/void-package](https://github.com/sofijacom/void-package) - Void Linux Software Repository
 - [Panther92/voidstation-packages](https://github.com/Panther92/voidstation-packages) - xbps package repository for VoidStation – XLibre, chdman, emulators and apps, built and signed with GitHub Actions
 - [cliamp/kleeamp](https://github.com/cliamp/kleeamp) - Cliamp, just for the mobile phone
