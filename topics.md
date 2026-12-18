@@ -1938,6 +1938,9 @@
 
 ## others 
 
+- [OpenMouse-Project/OpenMouse-Bridge](https://github.com/OpenMouse-Project/OpenMouse-Bridge) - A lightweight cross-platform background service for OpenMouse, providing device communication, application detection, and automatic profile switching on Windows and Linux.
+- [OpenMouse-Project/Desktop](https://github.com/OpenMouse-Project/Desktop) - OpenMouse desktop app (GPUI).
+- [Khame/kvoidcat](https://github.com/Khame/kvoidcat) - KVoidCat catalog releases
 - [status4O4/xbps-tree](https://github.com/status4O4/xbps-tree) - A fast CLI utility for visualizing dependency trees of xbps packages, written in Rust.
 - [wearmed/vpa](https://github.com/wearmed/vpa) - The endgame Void Linux package manager — xbps, the AUR, Flathub and .deb/.rpm/.xbps files in one tool
 - [sofijacom/void-package](https://github.com/sofijacom/void-package) - Void Linux Software Repository
