@@ -260,7 +260,7 @@
 
 ## agent-skills 
 
-- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 94 free LLM API providers & 580+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
+- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 97 free LLM API providers & 590+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) - Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
 - [eclipse-theia/theia-ide](https://github.com/eclipse-theia/theia-ide) - The Theia IDE: an open-source, AI-native IDE for desktop and browser, built on the Theia Platform and Theia AI. Bring your own key for any LLM, with MCP, Agent Skills, Claude Code and GitHub Copilot s
 - [eclipse-theia/theia](https://github.com/eclipse-theia/theia) - Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.
@@ -472,7 +472,7 @@
 
 ## awesome-list 
 
-- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 94 free LLM API providers & 580+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
+- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 97 free LLM API providers & 590+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
 - [Nriver/awesome-trilium](https://github.com/Nriver/awesome-trilium) - A collection of interesting Trilium Notes extensions. Including themes, widgets, scripts, API extensions, etc. Trilium插件合集
 - [nerdyslacker/desktop-web-browsers](https://github.com/nerdyslacker/desktop-web-browsers) - Almost full list of all desktop web browsers
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games) - A list of open source games.
@@ -662,7 +662,7 @@
 
 ## claude-code 
 
-- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 94 free LLM API providers & 580+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
+- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 97 free LLM API providers & 590+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
 - [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) - 🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracked.
 - [fujibee/agmsg](https://github.com/fujibee/agmsg) - agmsg lets Claude Code, Codex, Gemini and other coding agents work as one team. They message each other through a local SQLite file. The basics need no daemon and no network.
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
@@ -1726,7 +1726,7 @@
 
 ## llm 
 
-- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 94 free LLM API providers & 580+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
+- [nejib1/Free-LLM](https://github.com/nejib1/Free-LLM) - 97 free LLM API providers & 590+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) - Hundreds of models & providers. One command to find what runs on your hardware.
 - [decolua/9router](https://github.com/decolua/9router) - Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
@@ -1957,7 +1957,7 @@
 - [gnhen/midscroll](https://github.com/gnhen/midscroll) - FOSS Middle Mouse Scroll replacement for Linux
 - [void6720/VoidOS](https://github.com/void6720/VoidOS) - VoidOS — a from-scratch operating system project: custom bootloader and kernel, plus VoidOS Linux (Alpine-based, custom 6.18.58-voidos kernel, XFCE) with the vpm package manager.
 - [vix-project/vix](https://github.com/vix-project/vix) - Linux distribution with Nix, based on Void Linux rootfs
-- [mohitjoer/Toren-Linux](https://github.com/mohitjoer/Toren-Linux) - Toren Linux an opinionated premium Linux workstation with power
+- [mohitjoer/Toren-Linux](https://github.com/mohitjoer/Toren-Linux) - A complete Linux OS with its own desktop, ready from the first boot.
 - [OpenMouse-Project/OpenMouse-Bridge](https://github.com/OpenMouse-Project/OpenMouse-Bridge) - A lightweight cross-platform background service for OpenMouse, providing device communication, application detection, and automatic profile switching on Windows and Linux.
 - [OpenMouse-Project/Desktop](https://github.com/OpenMouse-Project/Desktop) - OpenMouse desktop app (GPUI).
 - [Khame/kvoidcat](https://github.com/Khame/kvoidcat) - KVoidCat catalog releases
@@ -3097,7 +3097,7 @@
 - [KunalSin9h/secops](https://github.com/KunalSin9h/secops) - A Ubuntu Security Suite Application.
 - [Soroushnk/Astro](https://github.com/Soroushnk/Astro) - a bash script to help you bypass GFW
 - [hawshemi/linux-optimizer](https://github.com/hawshemi/linux-optimizer) - Linux Optimizer
-- [pieroproietti/penguins-eggs-legacy](https://github.com/pieroproietti/penguins-eggs-legacy) - A professional and universal remastering tool for all major distributions
+- [penguins-eggs/penguins-eggs-legacy](https://github.com/penguins-eggs/penguins-eggs-legacy) - A professional and universal remastering tool for all major distributions
 - [89luca89/distrobox](https://github.com/89luca89/distrobox) - Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at
 - [AndronixApp/AndronixOrigin](https://github.com/AndronixApp/AndronixOrigin) - Andronix: Linux distros on Android without root (Termux + proot), with desktops in Termux:X11. App 8.x scripts are on the master branch.
 - [Daniel-Abrecht/dpa-image-builder](https://github.com/Daniel-Abrecht/dpa-image-builder) - A few makefiles & stuff to create images for various devices (librem5, pinephone-pro)
